@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Notebook",
+    "price": 750000
+  },
+  {
+    "id": 2,
+    "name": "Mouse",
+    "price": 12000
+  },
+  {
+    "id": 3,
+    "name": "Teclado",
+    "price": 25000
+  }
+]

@@ -1,16 +1,16 @@
-import express from 'express';
-import { PORT } from './config.js';
-import pool from './db.js';
-import userRoutes from './routes/users.js';
+import express from "express";
 
+import userRoutes from "./routes/users.js";
+import productRoutes from "./routes/products.js";
 
 const app = express();
+const PORT = 3000;
 
-app.get('/', (req, res) => {
-  res.send('Hello World!');
+app.use(express.json());
+
+app.use("/api/v1/users", userRoutes);
+app.use("/api/v1/products", productRoutes);
+
+app.listen(PORT, () => {
+  console.log(`API escuchando en http://localhost:${PORT}`);
 });
-
-app.use(userRoutes);
-
-app.listen(PORT);
-console.log(`Server running on port ${PORT}`);
